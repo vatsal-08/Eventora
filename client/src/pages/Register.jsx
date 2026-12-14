@@ -32,7 +32,8 @@ const Register = () => {
                 navigate('/dashboard');
             }
         } catch (err) {
-            setError(err);
+            setError(err.message??'');
+            console.log(err);
         } finally {
             setLoading(false);
         }
